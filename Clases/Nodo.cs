@@ -8,7 +8,7 @@ namespace Clases
 {
     public class Nodo
     {
-        public int dato;
+        public Libro  dato;
         public Nodo siguiente = null;
     }
 }

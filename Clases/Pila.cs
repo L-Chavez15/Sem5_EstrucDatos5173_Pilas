@@ -11,12 +11,11 @@ namespace Clases
         public Nodo cima=null;
 
         //apilar(PUSH)
-        public void Insertar(int d)
+        public void Apilar(Libro libro)
         {
             //1. crear nodo
             Nodo nuevo = new Nodo();
-            nuevo.dato = d;
-
+            nuevo.dato = libro;
             /*reducir código
             nuevo.siguiente = cima;
             cima = nuevo;*/
@@ -32,9 +31,9 @@ namespace Clases
             }
         }
         //Desapilar
-        public int Desapilar()
+        public Libro Desapilar()
         {
-            int dato = 0;
+            Libro dato = null;
             if (cima !=null)
             {
                 dato = cima.dato;
